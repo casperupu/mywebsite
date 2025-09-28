@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>casper type project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- Навигационное меню -->
+<nav class="navbar">
+    <div class="nav-container">
+        <h1 class="logo">Мой Сайт</h1>
+        <ul class="nav-menu">
+            <li><a href="#home" class="nav-link">Главная</a></li>
+            <li><a href="#about" class="nav-link">Обо мне</a></li>
+            <li><a href="#services" class="nav-link">Услуги</a></li>
+            <li><a href="#contact" class="nav-link">Контакты</a></li>
+        </ul>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </div>
+</nav>
+
+<!-- Главная секция -->
+<section id="home" class="hero">
+    <div class="hero-content">
+        <h1>Добро пожаловать!</h1>
+        <p>Изучаю возможности HTML, CSS и JS :)</p>
+        <button id="cta-button" class="cta-btn">Начать изучение</button>
+    </div>
+</section>
+
+<!-- Секция обо мне -->
+<section id="about" class="about">
+    <div class="container">
+        <h2>Обо мне</h2>
+        <div class="about-content">
+            <div class="about-text">
+                <p>Это демонстрационная страница для изучения веб-технологий.</p>
+                <ul class="features-list">
+                    <li>✅ Современный HTML5</li>
+                    <li>✅ Flexbox и Grid CSS</li>
+                    <li>✅ Анимации и переходы</li>
+                    <li>✅ JavaScript ES6+</li>
+                </ul>
+            </div>
+            <div class="about-image">
+                <img src="https://via.placeholder.com/400x300" alt="О нас" id="about-img">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Секция услуг с карточками -->
+<section id="services" class="services">
+    <div class="container">
+        <h2>Мои услуги</h2>
+        <div class="cards-grid">
+            <div class="card" data-category="web">
+                <h3>Веб-разработка</h3>
+                <p>Создание современных веб-приложений</p>
+                <span class="price">От 0$</span>
+                <button class="card-btn">Подробнее</button>
+            </div>
+            <div class="card" data-category="design">
+                <h3>Дизайн</h3>
+                <p>Креативный UI/UX дизайн</p>
+                <span class="price">От 0$</span>
+                <button class="card-btn">Подробнее</button>
+            </div>
+            <div class="card" data-category="seo">
+                <h3>SEO</h3>
+                <p>Продвижение в поисковых системах</p>
+                <span class="price">От 0$</span>
+                <button class="card-btn">Подробнее</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Форма обратной связи -->
+<section id="contact" class="contact">
+    <div class="container">
+        <h2>Свяжитесь со мной</h2>
+        <form id="contact-form" class="contact-form">
+            <div class="form-group">
+                <label for="name">Имя:</label>
+                <input type="text" id="name" name="name" required>
+                <span class="error-message" id="name-error"></span>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+                <span class="error-message" id="email-error"></span>
+            </div>
+
+            <div class="form-group">
+                <label for="service">Услуга:</label>
+                <select id="service" name="service">
+                    <option value="">Выберите услугу</option>
+                    <option value="web">Веб-разработка</option>
+                    <option value="design">Дизайн</option>
+                    <option value="seo">SEO</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="message">Сообщение:</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+                <span class="error-message" id="message-error"></span>
+            </div>
+
+            <div class="form-group">
+                <label class="checkbox-label">
+                    <input type="checkbox" id="newsletter" name="newsletter">
+                    <span class="checkmark"></span>
+                    Подписаться на рассылку
+                </label>
+            </div>
+
+            <button type="submit" class="submit-btn">Отправить</button>
+        </form>
+
+        <div id="form-message" class="form-message"></div>
+    </div>
+</section>
+
+<!-- Модальное окно -->
+<div id="modal" class="modal">
+    <div class="modal-content">
+        <span class="close">&times;</span>
+        <h3>Приветствие!</h3>
+        <p>Добро пожаловать на наш сайт! Это модальное окно.</p>
+        <button id="modal-close">Закрыть</button>
+    </div>
+</div>
+
+<!-- Футер -->
+<footer class="footer">
+    <div class="container">
+        <p>&copy; 2025 Мой Сайт. Все права не защищены.</p>
+        <div class="social-links">
+            <a href="t.me/casperdeveloper" class="social-link">Telegram</a>
+            <a href="https://www.tiktok.com/@caspeupupu?_t=ZP-906qY9MCVwt&_r=1" class="social-link">Tiktok</a>
+            <a href="https://www.instagram.com/casperupu?igsh=MWJxc2F0dHdreGV2Ng==" class="social-link">Instagram</a>
+        </div>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
